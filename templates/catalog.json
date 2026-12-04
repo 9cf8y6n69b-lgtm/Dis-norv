@@ -1,0 +1,8 @@
+[
+  {
+    "slug": "starter",
+    "name": "بوت ترحيب تجريبي",
+    "description": "يرسل رسالة ترحيب بسيطة عند انضمام عضو",
+    "entrypoint": "main.py"
+  }
+]
